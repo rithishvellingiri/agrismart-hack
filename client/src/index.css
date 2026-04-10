@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: #f0f9f0;
+  --color-primary-100: #dcf1dc;
+  --color-primary-200: #bbe1bc;
+  --color-primary-300: #8ec990;
+  --color-primary-400: #5ba85f;
+  --color-primary-500: #3d8c41;
+  --color-primary-600: #2e7032;
+  --color-primary-700: #26592a;
+  --color-primary-800: #214724;
+  --color-primary-900: #1c3b1e;
+  --color-primary-950: #0f2110;
+
+  --color-earth-50: #f8f6f3;
+  --color-earth-100: #eee9e1;
+  --color-earth-200: #ddcfbc;
+  --color-earth-300: #c5ae90;
+  --color-earth-400: #ae8c69;
+  --color-earth-500: #9b7654;
+  --color-earth-600: #8c6549;
+  --color-earth-700: #75523e;
+  --color-earth-800: #604437;
+  --color-earth-900: #4e392f;
+  --color-earth-950: #291d18;
+
+  --radius-2xl: 1.5rem;
+}
+
+@layer base {
+  html {
+  scroll-behavior: smooth;
+}
+
+:root {
+    font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 min-h-screen;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/70 backdrop-blur-md border border-white/20;
+  }
+
+  .card-shadow {
+    box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.05);
+  }
+}

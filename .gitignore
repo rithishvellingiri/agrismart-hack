@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+dist/
+build/
+.output/
+.nuxt/
+.next/
+.serverless/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
+.directory
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+env/
+venv/
+.env/
+.venv/
+Pipfile.lock
+poetry.lock
+
+# ML / Heavy files
+*.pt
+*.pth
+*.h5
+*.weights
+*.pkl
+*.joblib
