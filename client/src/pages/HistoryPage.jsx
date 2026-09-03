@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { motion } from 'framer-motion';
 import { History as HistoryIcon, Search, Filter, Calendar, TrendingUp, AlertTriangle } from 'lucide-react';
+import { API_BASE_URL } from '../utils/api';
 
 const HistoryPage = () => {
   const [history, setHistory] = useState([]);
@@ -11,7 +12,7 @@ const HistoryPage = () => {
   useEffect(() => {
     const fetchHistory = async () => {
       try {
-        const res = await axios.get('http://localhost:5000/api/history');
+        const res = await axios.get(`${API_BASE_URL}/api/history`);
         setHistory(res.data);
       } catch (err) {
         console.error(err);

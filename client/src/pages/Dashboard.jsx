@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import axios from 'axios';
 import { motion, AnimatePresence } from 'framer-motion';
+import { useAuth } from '../context/AuthContext';
+import { API_BASE_URL } from '../utils/api';
 import { 
   Sprout, IndianRupee, MapPin, Droplets, Info, ChevronRight, 
   BarChart3, PieChart, Activity, Sun, CloudRain, Wind, Thermometer,
@@ -34,7 +36,7 @@ const Dashboard = () => {
         landSize: parseFloat(formData.landSize),
         budget: parseFloat(formData.budget)
       };
-      const res = await axios.post('http://localhost:5000/api/recommendation', dataToSubmit, {
+      const res = await axios.post(`${API_BASE_URL}/api/recommendation`, dataToSubmit, {
         headers: { Authorization: `Bearer ${localStorage.getItem('token')}` }
       });
       setResult(res.data);
